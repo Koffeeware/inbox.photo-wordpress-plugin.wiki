@@ -1,4 +1,4 @@
-Welcome to the inbox.photo-wordpress-plugin wiki!
+Welcome to the inbox.photo wordpress plug-in wiki!
 
 # Purpose
 This plug-in is designed to help you link your Wordpress web site to your inbox.photo based web shop by providing shortcodes for your ordering pages.
